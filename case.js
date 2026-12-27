@@ -819,8 +819,18 @@
   window.addEventListener('popstate', () => {
     if (open && !history.state?.caseStudy) closeCase();
   });
-  // A reload keeps the address, but the page starts in the world.
-  if (location.hash.startsWith('#work/')) history.replaceState(null, '', location.pathname + location.search);
+  // A link from elsewhere (the CV, say) opens its project straight away. A
+  // reload keeps the address, but the page starts in the world. Either way
+  // the address is cleared first, so closing the case lands in the world.
+  if (location.hash.startsWith('#work/')) {
+    const linked = projectData.findIndex((item) => item.slug === location.hash.slice('#work/'.length));
+    const followed = performance.getEntriesByType('navigation')[0]?.type === 'navigate';
+    history.replaceState(null, '', location.pathname + location.search);
+    if (followed && linked >= 0) {
+      selectProject(linked);
+      openCase(linked);
+    }
+  }
 
   // While it is open the world's own keys and touch-walking stay out of
   // it: Esc closes, and everything else scrolls or clicks the page.
