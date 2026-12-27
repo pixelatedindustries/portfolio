@@ -3430,7 +3430,7 @@ const CAREER = [
     title: ['Systems', 'Engineer'], note: 'Pet Plus',
     say: ['Now I build their systems.', 'Their shop loads in 1 second, not 40.'],
     result: 'Shop loads in 1s, not 40s · $5,000+ saved',
-    summary: 'Built custom in-house software saving $5,000+ (R82,200). Rebuilt web storefront with Cloudflare DNS slashing LCP from 40s to ~1s, created Lightspeed financial dashboards, and developed DOM injection tools.',
+    summary: 'Built custom in-house software saving $5,000+ (R82,200). Rebuilt the Shopify storefront, slashing LCP from 40s to ~1s and improving SEO and Google rankings, created Lightspeed financial dashboards, and developed DOM injection tools.',
   },
 ];
 const CLIMB_HIP = 102; // his hip above the foot of a climb before he rises
@@ -7390,7 +7390,7 @@ const chapterDetail = document.querySelector('.chapter-detail');
 const chapterCopy = [
   'Building websites and web apps since 2020, shifting focus in 2022 to creating exceptional UI/UX designs. Designing clean, custom front-end interfaces that look great for users and are easy for other developers to work with.',
   'Set up core IT infrastructure from the ground up at Pet Plus, including internal systems, code repos, and Google Workspace. Led the first automated synchronization between Lightspeed POS and Shopify so inventory and sales synced without a hitch.',
-  'Built bespoke in-house software saving $5,000+ (R82,200). Rebuilt the web storefront with Cloudflare DNS, slashing LCP from 40s to ~1s. Created custom Lightspeed POS and Shopify dashboards and injected custom apps directly into Lightspeed.',
+  'Built bespoke in-house software saving $5,000+ (R82,200). Rebuilt the Shopify storefront, slashing LCP from 40s to ~1s and improving SEO and Google rankings. Created custom Lightspeed POS and Shopify dashboards and injected custom apps directly into Lightspeed.',
   'Continuing to push the envelope on user-first interface design, performance optimization, and custom software that bridges business needs with delightful user experiences.',
 ];
 let activeChapter = 0;
